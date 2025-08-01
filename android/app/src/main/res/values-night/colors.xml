@@ -1,0 +1,3 @@
+<resources>
+    <color name="splash_background">#000000</color> <!-- Ensures dark mode uses the correct color -->
+</resources>
